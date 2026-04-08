@@ -1,16 +1,53 @@
-## Hi there 👋
+# 👋 Hola, soy Elkin
 
-<!--
-**ElkinVarAl/ElkinVarAl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Ingeniero de Sistemas  
+📱 Desarrollador de aplicaciones móviles  
+📊 Especializándome en Analítica de Datos  
+🚀 Aprendiz constante
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Sobre mí
+
+Soy desarrollador en proceso de crecimiento, enfocado en la creación de aplicaciones móviles útiles y funcionales.  
+Me interesa combinar el desarrollo de software con el análisis de datos para crear soluciones más inteligentes.
+
+---
+
+## 🛠️ Tecnologías
+
+- Flutter
+- SQLite
+- MySQL
+- Git & GitHub
+
+---
+
+## 📱 Proyectos destacados
+
+🔹 **Gestor de Gastos**  
+Aplicación móvil para el control de gastos personales.
+
+🔹 **Control de Personal**  
+App para registrar y gestionar información del personal en tiempo real.
+
+🔹 **Gestor de contraseñas**  
+Aplicación móvil para la gestión de contraseñas.
+
+---
+
+## 📈 Actualmente
+
+- Aprendiendo desarrollo móvil avanzado  
+- Estudiando analítica de datos  
+- Construyendo proyectos reales
+
+---
+
+## 📫 Contacto
+
+📧 elkinvaral@gmail.com
+
+---
+
+⭐ *Siempre aprendiendo, siempre construyendo.*
